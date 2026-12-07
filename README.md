@@ -102,7 +102,7 @@ Reports about quests, boss behavior, crafting, and equipment visuals are especia
 **Cycli Tempore** is an unofficial fan-made mod for that game.
 
 [download-player]: https://github.com/HollowIRL/Cycli-Tempore-Castaway-2/tree/main/flash_player_bundled
-[download-swf]: https://github.com/HollowIRL/Cycli-Tempore-Castaway-2/blob/main/castaway2_CycliTempore_final.swf
+[download-swf]: https://github.com/HollowIRL/Cycli-Tempore-Castaway-2/raw/refs/heads/main/castaway2_CycliTempore_final.swf
 
 <!-- Background references, separate from the mod's download links. -->
 [earlier-edits]: https://www.speedrun.com/castaway2/resources/1eog6
