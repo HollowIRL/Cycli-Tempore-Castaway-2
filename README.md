@@ -26,7 +26,7 @@ Choose the edition that fits how you want to play. You only need one.
 ### With bundled Flash Player
 
 1. Download the bundled-player edition using the link above.
-2. Follow the launch instructions supplied with that release. If it is distributed as an archive, extract it before launching.
+2. Follow the launch instructions supplied with that release.
 3. Start the game using the included player.
 
 ### SWF only
@@ -101,8 +101,8 @@ Reports about quests, boss behavior, crafting, and equipment visuals are especia
 
 **Cycli Tempore** is an unofficial fan-made mod for that game.
 
-[download-player]: https://github.com/HollowIRL/Cycli-Tempore-Castaway-2/flash_player_bundled
-[download-swf]: https://github.com/HollowIRL/Cycli-Tempore-Castaway-2/swf_file_only/Cycli_Tempore.swf
+[download-player]: https://github.com/HollowIRL/Cycli-Tempore-Castaway-2/tree/main/flash_player_bundled
+[download-swf]: https://github.com/HollowIRL/Cycli-Tempore-Castaway-2/blob/main/castaway2_CycliTempore_final.swf
 
 <!-- Background references, separate from the mod's download links. -->
 [earlier-edits]: https://www.speedrun.com/castaway2/resources/1eog6
